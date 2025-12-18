@@ -1,0 +1,64 @@
+{
+  "brand": "CareGiver",
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "user_login": "User Login",
+    "provider_login": "Provider"
+  },
+  "footer": {
+    "quick_links": "Quick Links",
+    "services": "Services",
+    "contact_info": "Contact Info",
+    "copy": "© 2024 CareGiver. All rights reserved."
+  },
+  "forms": {
+    "login": {
+      "title": "User Login",
+      "email_label": "Email Address",
+      "email_placeholder": "you@example.com",
+      "password_label": "Password",
+      "password_placeholder": "Enter your password",
+      "submit": "Login",
+      "no_account": "Don't have an account?",
+      "register_link": "Register here",
+      "back_home": "Back to Home"
+    },
+    "register": {
+      "title": "Create Account",
+      "first_name": "First Name",
+      "first_name_placeholder": "Your first name",
+      "last_name": "Last Name",
+      "last_name_placeholder": "Your last name",
+      "email": "Email Address",
+      "email_placeholder": "you@example.com",
+      "phone": "Phone Number",
+      "phone_placeholder": "+8801XXXXXXXXX",
+      "experience_years": "Years of Experience",
+      "hourly_rate": "Hourly Rate ($)",
+      "password": "Password",
+      "password_placeholder": "At least 6 characters",
+      "confirm_password": "Confirm Password",
+      "submit": "Register",
+      "have_account": "Already have an account?",
+      "login_link": "Login here"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "intro": "We'd love to hear from you. Get in touch with us today!",
+      "name": "Full Name",
+      "name_placeholder": "Your full name",
+      "email": "Email Address",
+      "email_placeholder": "you@example.com",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "subject_placeholder": "Subject of your message",
+      "message": "Message",
+      "message_placeholder": "Write your message here...",
+      "submit": "Send Message"
+    }
+  }
+}
+

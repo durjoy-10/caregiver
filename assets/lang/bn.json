@@ -1,0 +1,63 @@
+{
+  "brand": "কেয়ারগিভার",
+  "nav": {
+    "home": "প্রথম পাতা",
+    "services": "সেবা সমূহ",
+    "about": "আমাদের সম্পর্কে",
+    "contact": "যোগাযোগ",
+    "user_login": "ব্যবহারকারী লগইন",
+    "provider_login": "প্রোভাইডার"
+  },
+  "footer": {
+    "quick_links": "দ্রুত লিঙ্ক",
+    "services": "সেবা সমূহ",
+    "contact_info": "যোগাযোগ তথ্য",
+    "copy": "© 2024 কেয়ারগিভার. সর্বস্বত্ব সংরক্ষিত।"
+  },
+  "forms": {
+    "login": {
+      "title": "ব্যবহারকারী লগইন",
+      "email_label": "ইমেইল ঠিকানা",
+      "email_placeholder": "you@example.com",
+      "password_label": "পাসওয়ার্ড",
+      "password_placeholder": "আপনার পাসওয়ার্ড লিখুন",
+      "submit": "লগইন",
+      "no_account": "অ্যাকাউন্ট নেই?",
+      "register_link": "এখানে রেজিস্টার করুন",
+      "back_home": "হোম পেজে ফিরে যান"
+    },
+    "register": {
+      "title": "অ্যাকাউন্ট তৈরি করুন",
+      "first_name": "নামের প্রথম অংশ",
+      "first_name_placeholder": "আপনার নাম",
+      "last_name": "নামের শেষ অংশ",
+      "last_name_placeholder": "আপনার фамিলি নাম",
+      "email": "ইমেইল ঠিকানা",
+      "email_placeholder": "you@example.com",
+      "phone": "ফোন নম্বর",
+      "phone_placeholder": "+8801XXXXXXXXX",
+      "experience_years": "অভিজ্ঞতার বছর",
+      "hourly_rate": "প্রতি ঘণ্টার হার ($)",
+      "password": "পাসওয়ার্ড",
+      "password_placeholder": "কমপক্ষে 6 অক্ষর",
+      "confirm_password": "পাসওয়ার্ড নিশ্চিত করুন",
+      "submit": "রেজিস্টার",
+      "have_account": "ইতিমধ্যে একটি অ্যাকাউন্ট আছে?",
+      "login_link": "এখানে লগইন করুন"
+    },
+    "contact": {
+      "title": "যোগাযোগ",
+      "intro": "আপনার মতামত আমাদের কাছে গুরুত্বপূর্ণ। যোগাযোগ করুন!",
+      "name": "পুরো নাম",
+      "name_placeholder": "আপনার পুরো নাম",
+      "email": "ইমেইল ঠিকানা",
+      "email_placeholder": "you@example.com",
+      "phone": "ফোন নম্বর",
+      "subject": "বিষয়",
+      "subject_placeholder": "মেসেজের বিষয়",
+      "message": "মেসেজ",
+      "message_placeholder": "আপনার মেসেজ লিখুন...",
+      "submit": "পাঠান"
+    }
+  }
+}
